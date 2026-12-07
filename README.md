@@ -4,7 +4,7 @@
 
 MIG estimates how much each output row of a decoder FFN down-projection contributes to answers on text-only and image–text calibration examples. It refines the row rankings using attention-guided context scores, then fine-tunes a layer-balanced subset of low-importance rows.
 
-[architecture.pdf](https://github.com/user-attachments/files/35980586/architecture.pdf)
+![MIG architecture showing attribution of FFN rows, context-guided row selection, and sparse fine-tuning of selected rows.](assets/architecture.png)
 
 ## Code structure
 
